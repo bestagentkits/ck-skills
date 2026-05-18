@@ -1,0 +1,39 @@
+{
+  "name": "bestagentkits",
+  "owner": {
+    "name": "BestAgentKits",
+    "email": "support@agentkit.best",
+    "url": "https://github.com/bestagentkits"
+  },
+  "metadata": {
+    "description": "Best Toolkits for Your AI Agents — production-grade Claude Code skills curated by the GoClaw / AgentBrain team.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ck-skills",
+      "source": "./plugins/ck-skills",
+      "description": "14 battle-tested Claude Code skills covering planning, research, code review, UI/UX, databases, copywriting, design, video, and more.",
+      "version": "1.0.0",
+      "author": {
+        "name": "BestAgentKits",
+        "url": "https://github.com/bestagentkits"
+      },
+      "homepage": "https://github.com/bestagentkits/ck-skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "skills",
+        "claude-code",
+        "agents",
+        "planning",
+        "research",
+        "code-review",
+        "ui-ux",
+        "design",
+        "copywriting",
+        "databases"
+      ]
+    }
+  ]
+}

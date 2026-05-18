@@ -1,0 +1,25 @@
+{
+  "name": "ck-skills",
+  "version": "1.0.0",
+  "description": "14 battle-tested Claude Code skills for planning, research, code review, UI/UX, databases, copywriting, design, video, and more — curated by the GoClaw / AgentBrain team.",
+  "author": {
+    "name": "BestAgentKits",
+    "email": "support@agentkit.best",
+    "url": "https://github.com/bestagentkits"
+  },
+  "homepage": "https://github.com/bestagentkits/ck-skills",
+  "repository": "https://github.com/bestagentkits/ck-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "agents",
+    "planning",
+    "research",
+    "code-review",
+    "ui-ux",
+    "design",
+    "databases",
+    "copywriting"
+  ]
+}
